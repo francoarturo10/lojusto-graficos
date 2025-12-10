@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante D3.js</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <a href="#" class="saltarInicio">Volver</a>
+    <header>
+        <h1>Lo Justo - Sabor y Calidad</h1>
+        <div id="logo"></div>
+    </header>
+
+    <section>
+        <h2>Ventas por Categoría</h2>
+        <div id="barras"></div>
+    </section>
+
+    <section>
+        <h2>Popularidad vs Precio</h2>
+        <select id="categoriaSelect">
+            <option value="all">Todas</option>
+            <option value="hamburguesas">Hamburguesas</option>
+            <option value="pizzas">Pizzas</option>
+            <option value="broaster">Broaster</option>
+            <option value="postres">Postres</option>
+            <option value="bebidas">Bebidas</option>
+        </select>
+        <div id="dispersión"></div>
+    </section>
+
+    <section>
+        <h2>Evolución de Ventas</h2>
+        <div id="linea"></div>
+    </section>
+
+    <script src="logo.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
